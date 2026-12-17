@@ -10,13 +10,15 @@ public sealed record DiagramSeriesRelationalModel : IDiagramSeriesRelationalMode
         IGuid id,
         IGuid diagramId,
         IString label,
-        IString source
+        IString source,
+        IString color
     )
     {
         Id = id;
         DiagramId = diagramId;
         Label = label;
         Source = source;
+        Color = color;
     }
 
     public IGuid Id { get; }
@@ -26,4 +28,6 @@ public sealed record DiagramSeriesRelationalModel : IDiagramSeriesRelationalMode
     public IString Label { get; }
 
     public IString Source { get; }
+
+    public IString Color { get; }
 }

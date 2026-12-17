@@ -17,6 +17,7 @@ public sealed record DiagramSeriesRelationalModelTests
             id,
             new Guid(),
             new RandomString(),
+            new RandomString(),
             new RandomString()
         );
 
@@ -31,6 +32,7 @@ public sealed record DiagramSeriesRelationalModelTests
         IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
             new Guid(),
             id,
+            new RandomString(),
             new RandomString(),
             new RandomString()
         );
@@ -47,6 +49,7 @@ public sealed record DiagramSeriesRelationalModelTests
             new Guid(),
             new Guid(),
             label,
+            new RandomString(),
             new RandomString()
         );
 
@@ -62,9 +65,26 @@ public sealed record DiagramSeriesRelationalModelTests
             new Guid(),
             new Guid(),
             new RandomString(),
-            source
+            source,
+            new RandomString()
         );
 
         Assert.Equal(source.TextValue, model.Source.TextValue);
+    }
+
+    [Fact]
+    public void InitializeColorCorrectly()
+    {
+        IString color = new RandomString();
+
+        IDiagramSeriesRelationalModel model = new DiagramSeriesRelationalModel(
+            new Guid(),
+            new Guid(),
+            new RandomString(),
+            new RandomString(),
+            color
+        );
+
+        Assert.Equal(color.TextValue, model.Color.TextValue);
     }
 }
