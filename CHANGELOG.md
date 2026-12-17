@@ -6,6 +6,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.1.0-preview.2.0.0] — 2026-12-17
+
+### Added
+- **`DiagramSeriesRelationalModel.Color`** — each diagram series now carries a
+  color as an `IString` holding a hex value (`#RRGGBB`), implementing the new
+  `Color` member of `IDiagramSeriesRelationalModel`.
+
+### Changed
+- **Breaking:** the `DiagramSeriesRelationalModel` constructor takes a new last
+  parameter, `color`. Callers must pass a color after `source`.
+- Updated `Pure.Diagram.RelationalModel.Abstractions` to `0.1.0-preview.3.0.0`.
+
 ## [0.1.0-preview.1.1.0] — 2026-11-11
 
 ### Added
