@@ -17,7 +17,7 @@ Concrete relational model records for the **Pure** ecosystem — immutable imple
 |------|-----------|------------|
 | `DiagramRelationalModel` | `IDiagramRelationalModel` | `Id`, `Title`, `Description`, `TypeId` |
 | `DiagramTypeRelationalModel` | `IDiagramTypeRelationalModel` | `Id`, `Name` |
-| `DiagramSeriesRelationalModel` | `IDiagramSeriesRelationalModel` | `Id`, `DiagramId`, `Label`, `Source` |
+| `DiagramSeriesRelationalModel` | `IDiagramSeriesRelationalModel` | `Id`, `DiagramId`, `Label`, `Source`, `Color` (hex `#RRGGBB`) |
 
 All properties are constructor-assigned and exposed as read-only `get`-only members.
 
